@@ -1,7 +1,7 @@
 const birthdayConfig = {
   name: 'Vincy',
-  birthdayMonth: 9,
-  birthdayDay: 14,
+  birthdayMonth: 12,
+  birthdayDay: 8,
   song: '/assets/birthday-song.mp3',
   heroSubtitle: 'Yep… I actually made an entire website for your birthday. 😂',
   messageHeading: 'A letter from your partner-in-chaos 💌',
