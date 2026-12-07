@@ -9,10 +9,6 @@ const sparkles = ['🎉', '⭐', '✨', '🎊', '💫', '🍰']
 
 export default function PreBirthdayScreen({ remaining, target, music }) {
   const reduce = useReducedMotion()
-  const dateStr = target
-    ? target.toLocaleDateString(undefined, { month: 'long', day: 'numeric' })
-    : birthdayLabel(birthdayConfig.birthdayMonth, birthdayConfig.birthdayDay)
-
   return (
     <section id="home" className="hero" aria-label="Birthday countdown">
       <BackgroundEffects density={0.9} />
@@ -57,9 +53,7 @@ export default function PreBirthdayScreen({ remaining, target, music }) {
         <p className="hero-sub">Your special day is almost here…</p>
         {remaining && <Countdown remaining={remaining} />}
         <p className="hero-sub">
-          See you on <strong>{birthdayLabel(birthdayConfig.birthdayMonth, birthdayConfig.birthdayDay)} ✨</strong>
-          <span className="waiting-date">({dateStr} · your local time · unlocks automatically at midnight)</span>
-        </p>
+          See you on <strong>{birthdayLabel(birthdayConfig.birthdayMonth, birthdayConfig.birthdayDay)} ✨</strong>        </p>
         <p className="sealed" aria-hidden="true">🎁 sealed with chaos 😂 🎁</p>
       </motion.div>
 

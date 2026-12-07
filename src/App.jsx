@@ -8,6 +8,9 @@ import MemoryGallery from './components/MemoryGallery.jsx'
 import MusicGate, { MusicFab, useMusic } from './components/MusicPlayer.jsx'
 import Navbar from './components/Navbar.jsx'
 import PreBirthdayScreen from './components/PreBirthdayScreen.jsx'
+import StoryTimeline from './components/StoryTimeline.jsx'
+import HeartLetter from './components/HeartLetter.jsx'
+import Proposal from './components/Proposal.jsx'
 import SpecialReasons from './components/SpecialReasons.jsx'
 import { birthdayLabel } from './utils/date.js'
 import { useBirthdayClock } from './hooks/useBirthdayClock.js'
@@ -31,6 +34,9 @@ function BirthdayExperience({ music }) {
         <SpecialReasons />
         <BirthdayCake />
         <FinalSurprise />
+        <StoryTimeline />
+        <HeartLetter />
+        <Proposal />
       </main>
       <footer className="footer">
             <p>Over-engineered with 🎉 by an awesome friend · {birthdayLabel(birthdayConfig.birthdayMonth, birthdayConfig.birthdayDay)}</p>
